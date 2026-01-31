@@ -7,6 +7,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: foo
-        uses: <your-username>/hello-world-composite-action@v1
+        uses: LilithUwU/hello-world-composite-action@v1
         with:
           who-to-greet: 'this is a message running in my first action'
